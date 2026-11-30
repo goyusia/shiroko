@@ -1,4 +1,5 @@
 import bot/job
+import feature/bookmark
 import feature/counter
 import feature/crash
 import feature/ops
@@ -17,6 +18,7 @@ pub fn create_simple_handler(argv: List(String)) {
     ["!ops.deploy", ..args] -> Ok(ops.execute_deploy(args, _))
     ["!ops.restart", ..args] -> Ok(ops.execute_restart(args, _))
     ["!showcase.ntfy", ..args] -> Ok(showcase.execute_ntfy(args, _))
+    ["!bookmark.add", ..args] -> Ok(bookmark.execute_add(args, _))
     _ -> Error(Nil)
   }
 }
