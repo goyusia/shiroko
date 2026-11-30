@@ -23,3 +23,8 @@ dev:
 
 run:
 	cd shiroko && gleam run
+
+clean:
+	cd stdx && gleam clean
+	cd protocol && gleam clean
+	cd shiroko && gleam clean
