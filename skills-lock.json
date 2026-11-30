@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "code-complete": {
+      "source": "ciembor/agent-rules-books",
+      "commit": "893a88a6fce3a80c565bf39ac65021b43a8b2990",
+      "sourceType": "github",
+      "skillPath": "code-complete/SKILL.md",
+      "computedHash": "7198c955f82f6f48bf538457b1b575e04178b74a5840b010c3ad45a708266998"
+    },
+    "ponytail": {
+      "source": "DietrichGebert/ponytail",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "sourceType": "github",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b"
+    }
+  }
+}
