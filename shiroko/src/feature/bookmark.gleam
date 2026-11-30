@@ -90,12 +90,16 @@ fn add_bookmark(input: AddInput, reporter: Reporter) {
   let arguments = boolean_flag(arguments, "--offline", input.offline)
   let arguments = optional_flag(arguments, "--title", input.title)
 
-  case shellout.command("shiori", arguments, ".", []) {
+  let options = [
+    shellout.SetEnvironment([#("SHIORI_HTTP_SECRET_KEY", "cli-unused")]),
+  ]
+  case shellout.command("shiori", arguments, ".", options) {
     Ok(output) -> reporter.send(output)
-    Error(#(status, output)) ->
-      reporter.send(
-        "bookmark.add failed (exit " <> int.to_string(status) <> "): " <> output,
-      )
+    Error(#(status, output)) -> {
+      let message =
+        "bookmark.add failed (exit " <> int.to_string(status) <> "): " <> output
+      reporter.send(message)
+    }
   }
 }
 
