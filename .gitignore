@@ -3,3 +3,7 @@
 **/build
 erl_crash.dump
 .env
+
+# agents
+.agents/skills/code-complete
+.agents/skills/ponytail
